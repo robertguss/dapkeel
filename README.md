@@ -1,3 +1,8 @@
+> **Archived — Consolidated into `robertguss/keel-stack`**
+>
+> `dapkeel` now lives in the unified [`keel-stack`](https://github.com/robertguss/keel-stack/tree/main/packs/keel-canvas) monorepo as **`keel pack canvas`**.
+> Install the single `keel` binary from [keel.robertguss.com](https://keel.robertguss.com/) — and run `keel shims install` if you want to keep invoking `dapkeel` directly via multi-call symlink.
+
 # `dapkeel`
 
 **Blazing-fast, agent-first (DX + AX) Rust CLI for Instructure's Data Access Platform (Canvas Data 2).**
